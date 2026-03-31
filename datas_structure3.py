@@ -97,8 +97,8 @@ print(user)
 """
 
 user = {"id": 1,
-        "name": "Small Ace",
-        "age": 70,
+        "name": "John",
+        "age": 30,
         "city": "Berlin"
         }
 
