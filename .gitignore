@@ -1,3 +1,4 @@
 function.log
+project1.py
 # Ignore log files
 *.log  
